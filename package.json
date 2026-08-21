@@ -1,0 +1,29 @@
+{
+  "name": "api-loadbench",
+  "version": "1.0.0",
+  "description": "Zero-dependency HTTP/HTTPS concurrent load benchmarker & p50/p95/p99 latency profiler with ASCII histogram and CI SLA gates",
+  "type": "module",
+  "main": "./src/index.js",
+  "bin": {
+    "api-loadbench": "./bin/api-loadbench.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "benchmark",
+    "load-testing",
+    "http",
+    "latency",
+    "p95",
+    "p99",
+    "devops",
+    "cli",
+    "nodejs"
+  ],
+  "author": "Indra Setya Ari Irawan <irwanblora286@gmail.com>",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
